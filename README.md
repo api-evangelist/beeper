@@ -110,6 +110,41 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Beeper Agentic Access](https://apis.io/agentic-access/beeper/beeper-agentic-access/)
 
+#### JSON Schema (24)
+
+The data models the API reads and writes.
+
+- [AddReactionOutput](https://apis.io/schemas/beeper/beeper-add-reaction-output/)
+- [Chat](https://apis.io/schemas/beeper/beeper-chat/)
+- [ConnectInfoOutput](https://apis.io/schemas/beeper/beeper-connect-info-output/)
+- [CreateChatInput](https://apis.io/schemas/beeper/beeper-create-chat-input/)
+- [CreateChatOutput](https://apis.io/schemas/beeper/beeper-create-chat-output/)
+- [DownloadAssetInput](https://apis.io/schemas/beeper/beeper-download-asset-input/)
+- [DownloadAssetOutput](https://apis.io/schemas/beeper/beeper-download-asset-output/)
+- [EditMessageOutput](https://apis.io/schemas/beeper/beeper-edit-message-output/)
+- [FocusAppInput](https://apis.io/schemas/beeper/beeper-focus-app-input/)
+- [FocusAppOutput](https://apis.io/schemas/beeper/beeper-focus-app-output/)
+- [GetAccountsOutput](https://apis.io/schemas/beeper/beeper-get-accounts-output/)
+- [ListChatsOutput](https://apis.io/schemas/beeper/beeper-list-chats-output/)
+- [ListContactsOutput](https://apis.io/schemas/beeper/beeper-list-contacts-output/)
+- [ListMessagesOutput](https://apis.io/schemas/beeper/beeper-list-messages-output/)
+- [Message](https://apis.io/schemas/beeper/beeper-message/)
+- [RemoveReactionOutput](https://apis.io/schemas/beeper/beeper-remove-reaction-output/)
+- [SearchChatsOutput](https://apis.io/schemas/beeper/beeper-search-chats-output/)
+- [SearchContactsOutput](https://apis.io/schemas/beeper/beeper-search-contacts-output/)
+- [SearchMessagesOutput](https://apis.io/schemas/beeper/beeper-search-messages-output/)
+- [StartChatInput](https://apis.io/schemas/beeper/beeper-start-chat-input/)
+- [UnifiedSearchOutput](https://apis.io/schemas/beeper/beeper-unified-search-output/)
+- [UploadAssetInput](https://apis.io/schemas/beeper/beeper-upload-asset-input/)
+- [UploadAssetMultipart](https://apis.io/schemas/beeper/beeper-upload-asset-multipart/)
+- [UploadAssetOutput](https://apis.io/schemas/beeper/beeper-upload-asset-output/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Beeper Context](https://apis.io/jsonld/beeper/beeper-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -128,6 +163,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Beeper Desktop Api Overlay](https://apis.io/overlays/beeper/beeper-desktop-api-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Beeper API Rules](https://apis.io/rules/beeper/beeper-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -145,7 +186,7 @@ The permissions the API asks for.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://beeper.com/)
+- [Website](https://www.beeper.com/)
 - [Documentation](https://developers.beeper.com/desktop-api/)
 - [Getting started](https://developers.beeper.com/desktop-api/)
 - [API reference](https://developers.beeper.com/desktop-api-reference/)
@@ -159,18 +200,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 49.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 52.9 |
-| Contract governance | 4.5 |
-| Operational transparency | 26.3 |
+| Contract quality | 55.9 |
+| Contract governance | 18.2 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 66.1 |
-| Access clarity | 34.2 |
+| Access clarity | 40.4 |
 
-**Agent readiness 27.0** — agent-aware
+**Agent readiness 33.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -180,10 +221,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -195,8 +236,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/beeper/](https://apis.io/providers/beeper/).
 
